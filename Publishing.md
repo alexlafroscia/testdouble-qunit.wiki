@@ -9,4 +9,5 @@ yarn lerna publish --repo-version 2.0.0-beta.0 --npm-tag=next
 For a "latest" publish, the command would leave off `npm-tag`
 
 ```bash
-yarn lerna publish --repo-version 2.0.0-beta.0 --npm-tag=next
+yarn lerna publish --repo-version 2.0.0
+```
