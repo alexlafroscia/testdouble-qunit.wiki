@@ -14,4 +14,4 @@ yarn lerna publish --repo-version 2.0.0
 
 ***
 
-<sup>1</sup>: This is actually not exactly right now, while the `2.0.0` release is still a WIP. The `latest` of the Ember add-on is the beta, since there is no other version, while the `latest` of `testdouble-qunit` is the last non-pre-release version. However, the version numbers of `next` are the same.
+1. This is actually not exactly right now, while the `2.0.0` release is still a WIP. The `latest` of the Ember add-on is the beta, since there is no other version, while the `latest` of `testdouble-qunit` is the last non-pre-release version. However, the version numbers of `next` are the same.
